@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+    - uses: actions/checkout@v7
+
+    - uses: actions/setup-python@v7
+      with:
+        python-version: '3.13'  # the Python version of Blender 5.3
+        cache: pip  # the bpy wheel is 400 MB
+        cache-dependency-path: requirements-test.txt
+
+    - name: Install Blender as a Python module
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y --no-install-recommends libegl1 libgl1 libice6 libsm6 libxfixes3 libxi6 libxkbcommon0 libxrender1 libxxf86vm1
+        pip install -r requirements-test.txt
+
+    - name: Install datafix
+      # TODO switch to @main when https://github.com/hannesdelbeke/datafix/pull/1 is merged
+      run: |
+        pip install "datafix @ git+https://github.com/hannesdelbeke/datafix@fix-ui-and-false-results"
+        pip install -e .
+
+    - name: Run tests in headless Blender
+      run: python -m pytest -v
+
+  format:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v7
+
+    - uses: actions/setup-python@v7
+      with:
+        python-version: '3.13'
+
+    - name: Check formatting with black
+      run: |
+        pip install black==26.12.0
+        black --check --diff .
