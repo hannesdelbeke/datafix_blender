@@ -1,0 +1,61 @@
+README.md
+  s_de5460aed222d8::t_52e25d03ff6e59 1,3,5-11,13-17,20,23-48,50-82
+datafix_blender/__init__.py
+  s_de5460aed222d8::t_c0f5e33ffbac49 1-4
+datafix_blender/nodes/actions/base.py
+  s_de5460aed222d8::t_445aaf482c44ad 4-5,7-9,11-19
+datafix_blender/nodes/actions/select_object.py
+  s_de5460aed222d8::t_9fa2f3890a93e0 1-33
+datafix_blender/nodes/collectors/mesh_objects.py
+  s_de5460aed222d8::t_4814dbd05e5a32 2,4,7-23
+datafix_blender/nodes/mesh_utils.py
+  s_de5460aed222d8::t_9b454d57a30261 1,4-8,10-11,13-32
+datafix_blender/nodes/validators/material_slots.py
+  s_de5460aed222d8::t_1d5fcb239b66ef 1-40
+datafix_blender/nodes/validators/ngons.py
+  s_de5460aed222d8::t_8a99a61120ae9f 1-83
+datafix_blender/nodes/validators/object_name.py
+  s_de5460aed222d8::t_e936cb5e9f4a67 1-26
+datafix_blender/nodes/validators/transforms.py
+  s_de5460aed222d8::t_9d646869cddd6b 1-108
+datafix_blender/nodes/validators/uv_map.py
+  s_de5460aed222d8::t_178e604ceac283 2,4,6-21
+datafix_blender/sample_sessions/meshes.py
+  s_de5460aed222d8::t_42afacae6219e8 1-111
+datafix_blender/ui.py
+  s_de5460aed222d8::t_7fef7899d92b5a 1-55
+pyproject.toml
+  s_de5460aed222d8::t_08199c59868b9a 2,6-9,16,18-19,22,24-26,29
+pytest.ini
+  s_de5460aed222d8::t_90ec6b0e41671d 1-2
+requirements-test.txt
+  s_de5460aed222d8::t_ba241b152758ea 1-3
+tests/conftest.py
+  s_de5460aed222d8::t_30e459b09dd1d4 1-44
+tests/test_checks.py
+  s_de5460aed222d8::t_ee8ce266c2e256 1-99
+tests/test_fixes.py
+  s_de5460aed222d8::t_1a57798765e189 1-239
+tests/test_sample_session.py
+  s_de5460aed222d8::t_8edcf159194494 1-42
+tests/test_select.py
+  s_de5460aed222d8::t_a469958d1b25c1 1-53
+tests/test_ui.py
+  s_de5460aed222d8::t_47f7e7a0c1288b 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1c77cfcc06c9efab0254a1fcbdca6677dbadaa05",
+  "prompts": {},
+  "sessions": {
+    "s_de5460aed222d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "daaac0bc-13e2-49ae-a31d-a7444e9cf741",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Hannes Delbeke <3758308+hannesdelbeke@users.noreply.github.com>"
+    }
+  }
+}
