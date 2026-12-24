@@ -1,29 +1,29 @@
 [build-system]
-requires = ["setuptools", "setuptools-scm"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-namespaces = true
+include = ["datafix_blender*"]
+
+[tool.black]
+line-length = 120
 
 [project]
 name = "datafix_blender"
 authors = [
     {name = "Hannes"},
 ]
-description = "nodes for datafix"
+description = "Blender nodes for datafix, to find and fix problems in game assets"
 readme = "README.md"
-requires-python = ">=3.4"
-keywords = ["node", "validation"]
+requires-python = ">=3.10"
+keywords = ["blender", "game", "asset", "validation"]
 license = { file = "LICENSE" }
 classifiers = [
-    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3",
 ]
-#dynamic = ["dependencies"]
-dependencies = ['importlib-metadata; python_version<"3.7"']
-#dynamic = ["version"]
-version = "0.0.1"
+# the datafix 0.0.1 on PyPI is too old, install datafix from GitHub first. See the README
+dependencies = ["datafix"]
+version = "0.1.0"
 
 [project.urls]
-# Homepage = "https://github.com/datafix/datafix"
-# Source = "https://github.com/datafix/datafix"
-
+Homepage = "https://github.com/hannesdelbeke/datafix_blender"
